@@ -25,4 +25,4 @@ I am exploring [problem area] and plan to build [idea].
 
 ## Contact
 [manishnaik037@gmail.com]
-[ https://www.linkedin.com/in/manish-naik-8325a23b8?utm_source=share_via&utm_content=profile&utm_medium=member_android
+[https://www.linkedin.com/in/manish-naik-8325a23b8?utm_source=share_via&utm_content=profile&utm_medium=member_android]
